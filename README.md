@@ -155,7 +155,7 @@ software/hardware, that we like to do what we want on.
 - Will be a great things to come with that piece of tech.
  
  - you can read more about these opions here at my (Website)
- > click here: https://www.sereneforge.org/blogs/hardware/i-am-building-new-hardware/index.html
+ > click here: https://www.sereneforge.org/blogs/hardware/i-am-building-on-new-hardware/index.html
  __________________________________________________________________________________
 <br>
   <strong> The Goals Listed below 👇 </strong><br><br>
