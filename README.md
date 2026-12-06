@@ -148,7 +148,7 @@ software/hardware, that we like to do what we want on.
   People who use technology should have the freedom to decide how and when to use their devices—and when to disconnect
  
  - you can read more about these opions here at my (Website)
- > click here: https://www.sereneforge.org/blogs/ccs/opinion/dangers-on-mega-corps-and-big-tech/index.html
+ > click here: https://www.sereneforge.org/blogs/ccs/opinions/dangers-on-mega-corps-and-big-tech/index.html
   
 ### I am Building new Hardware
 - Not explaining much about the hardware that is currently being developed, but it will help change & rewrite the security of the technology we all use today.
