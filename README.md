@@ -22,7 +22,7 @@
 
 <br>
 
- ### Website only is accessible in countries listed: ->
+ ### Website only is accessible very few countries: Listed Countries: ->
  - Canada,
  - Germany,
  - Switzerland,
