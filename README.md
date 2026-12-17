@@ -22,6 +22,14 @@
 
 <br>
 
+ ### Website only is accessible in countries listed: ->
+ - Canada,
+ - Germany,
+ - Switzerland,
+ - Sweden.
+
+<br>
+
 ## The Greed on Technology & the rich demons that does wrong in so many ways.
   - My Legacy and goals are to fight for what matters and is civil.
   
