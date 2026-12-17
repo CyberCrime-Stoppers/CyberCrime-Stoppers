@@ -14,6 +14,16 @@ Have ideas for, or want to support, these products/services? Email me at:
 
 <br>
 
+<br>
+
+### My websites are only accessible from a few countries, listed below:
+- Canada
+- Germany
+- Switzerland
+- Sweden
+
+<br>
+
 ### Visit my websites, where all my archived projects/products live — and where sereneOS lives.
 - My CodeBase Page (my domain) — https://www.sereneforge.org/ — public access domain
 - My App Store Page (my domain) — https://www.sereneapps.org/ — public access domain
@@ -24,15 +34,6 @@ Have ideas for, or want to support, these products/services? Email me at:
 - My Appstore-Forge Page (my domains) — https://apps.sereneforge.org/, https://apps.sereneapps.org/, https://getsereneos.com — this domain is reserved for SereneOS to receive software/app updates. Public access domain.
 - My Appstore-Apps Page (my domains) — https://\*.getkernel-release.sereneapps.org/, https://\*.getkernel-do-release.install.getsereneos.com/ — this domain is reserved for Serene's OS kernel patches and updates on current kernel releases. Non-public domains.
 
-<br>
-
-### My websites are only accessible from a few countries, listed here:
-- Canada
-- Germany
-- Switzerland
-- Sweden
-
-<br>
 
 ## The Greed in Technology, & the Rich Demons Who Do Wrong in So Many Ways
 - My legacy and goals are to fight for what matters and what is civil.
