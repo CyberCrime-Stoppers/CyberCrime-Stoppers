@@ -186,19 +186,6 @@ ________________________________________________________________________________
 ### All repositories on the CyberCrime-Stoppers GitHub page.
 __________________________________________________________________________________
 
-**Repository colors — created by C.C.S:**
-
-| Color | Category | Total |
-|-------|----------|-------|
-| 🟥 PINK | Created by C.C.S | ( 1 ) |
-| 🟩 GREEN | Created by C.C.S | ( 4 ) |
-| 🟨 YELLOW | Created by C.C.S | ( 2 ) |
-| 🟧 ORANGE | Created by C.C.S | ( 1 ) |
-| 🟦 BLUE | Created by C.C.S | ( 1 ) |
-
-- Official releases & usable apps by C.C.S — Total ( 3 ): [PDUA] [SFE] [ICOND]
-- Created Linux apps by C.C.S — Grand total ( 24 )
-
 **Human vs AI — on developing repos:**
 
 | Repo | LLM/AI (%) | Human (%) |
@@ -222,6 +209,19 @@ ________________________________________________________________________________
 | S-OS | 97 % | 03 % |
 | S-AS | 97 % | 03 % |
 | S-FE | 98 % | 02 % |
+
+**Repository colors — created by C.C.S:**
+
+| Color | Category | Total |
+|-------|----------|-------|
+| 🟥 PINK | Created by C.C.S | ( 1 ) |
+| 🟩 GREEN | Created by C.C.S | ( 4 ) |
+| 🟨 YELLOW | Created by C.C.S | ( 2 ) |
+| 🟧 ORANGE | Created by C.C.S | ( 1 ) |
+| 🟦 BLUE | Created by C.C.S | ( 1 ) |
+
+- Official releases & usable apps by C.C.S — Total ( 3 ): [PDUA] [SFE] [ICOND]
+- Created Linux apps by C.C.S — Grand total ( 24 )
 
 **What the colors mean:**
 - 🟥 PINK — Proton AG accounts & services (apps & utilities).
