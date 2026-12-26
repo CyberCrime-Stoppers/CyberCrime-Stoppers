@@ -1,7 +1,7 @@
-## Hallo zusammen 👋
-### Ich heiße Scott 🙋
+## Hi there 👋
+### Mein Name ist Scott 🙋
 
- > Wenn ihr Ideen oder Unterstützung zu diesen Produkten/Diensten mitteilen möchtet, schreibt mir eine E-Mail an:<br><br>
+ > Ideen oder Unterstützung zu diesen Produkten/Diensten per E-Mail an mich @:<br><br>
 
  - Meine E-Mail
  > <mark>scott.the.developer@email-me.unixinbox.com</mark>
@@ -11,22 +11,22 @@
  - Meine Codeberg-Seite – https://codeberg.org/CyberCrime-Stoppers
  - Meine OpenDesktop-Seite – https://www.opendesktop.org/u/CyberCrime-Stoppers
 
- ### Ihr könnt meine Website besuchen, auf der alle meine archivierten Projekte/Produkte und sereneOS zu finden sind.
+ ### Ihr könnt meine Website besuchen, wo alle meine archivierten Projekte/Produkte und sereneOS leben.
  - Meine CodeBase-Seite (meine Domain) – https://www.sereneforge.org/ > öffentlich zugängliche Domain
  - Meine Appstore-Seite (meine Domain) – https://www.sereneapps.org/ > öffentlich zugängliche Domain.
- - Meine Appstore-Forge-Seite (meine Domain) – https://apps.sereneforge.org/ – https://apps.sereneapps.org/ > Diese Domain ist für SereneOS reserviert, um Software-/App-Updates abzurufen. Ebenfalls eine öffentlich zugängliche Domain.
- - Meine Appstore-Apps-Seite (meine Domain) – https://*.getkernel-release.sereneapps.org/ > Diese Domain ist für Serene's OS-Kernel-Patches und -Updates zu aktuellen Kernel-Versionen reserviert. Nicht öffentliche Domains
+ - Meine Appstore-Forge-Seite (meine Domain) – https://apps.sereneforge.org/ – https://apps.sereneapps.org/ > Diese Domain ist für SereneOS reserviert, um Software-/App-Updates abzuholen. Ebenfalls eine öffentlich zugängliche Domain.
+ - Meine Appstore-Apps-Seite (meine Domain) – https://*.getkernel-release.sereneapps.org/ > Diese Domain ist für die Kernel-Patches von SereneOS und Updates zu aktuellen Kernel-Versionen reserviert. Nicht öffentliche Domains
 
 <br>
 
-## Die Gier nach Technologie & die reichen Dämonen, die auf so viele Arten Unrecht tun.
+## Die Gier auf Technologie & die reichen Dämonen, die auf so viele Arten Unrecht tun.
   - Mein Vermächtnis und meine Ziele sind, für das zu kämpfen, was zählt und zivil ist.
   
-  - CyberCrime-Stoppers bedeutet nicht das, was der Name vermuten lässt. Es ist eine Referenz: Öffentlichkeitsbewusstsein dafür, wie Big Tech auf der westlichen Seite der Welt in der heutigen Welt offenbar für Kriminalität & aus Gier eingesetzt wird. Technik ist ein Werkzeug & sollte sicher sein und allen helfen!
+  - CyberCrime-Stoppers bedeutet nicht das, wonach es klingt. Es ist eine Referenz: Öffentlichkeitsarbeit dazu, wie Big Tech in der westlichen Welt – in der heutigen Welt – offenbar für Kriminalität & Gier benutzt wird. Technik ist ein Werkzeug & soll sicher und für alle hilfreich sein!
 
-  - Die Macht zu haben, unser Zeug zu besitzen, das wir bezahlt haben und besitzen. Nicht damit die Reichen es nehmen. Wir haben bezahlt, warum sollten wir also unsere Privatsphäre als Menschenrecht aufgeben, und warum sollten sie uns nicht erlauben oder mit anderen Worten es nahezu unmöglich machen, mit unseren Geräten und dem Zeug, das wir besitzen, zu tun, was wir wollen? Wir haben selbst repariert, wofür wir hart gearbeitet haben, und können es nach Belieben tun; das trägt auch dazu bei, den Müll auf Deponien zu begrenzen.
+  - Die Macht zu haben, unser Zeug zu besitzen, das wir bezahlt haben und besitzen. Nicht für die Reichen zum Nehmen – wir haben bezahlt, warum sollten wir unsere Privatsphäre als Menschenrecht aufgeben, und warum sollten sie uns nicht erlauben – anders gesagt: es uns nahezu unmöglich machen –, mit unseren Geräten und dem Zeug, das wir besitzen, zu tun, was wir wollen? Wir haben, was wir uns hart erarbeitet haben, und können es reparieren, wie wir wollen; das wird außerdem dazu beitragen, was auf den Mülldeponien landet, zu begrenzen.
 
-  - Für das zu kämpfen, was wir wirklich wollen und verdienen, erfordert ein ganzes Dorf, damit wir unser Vermächtnis und unsere Rechte als Menschen schützen – verdammt noch mal, wir arbeiten so verdammt hart. Lasst sie uns das nicht wegnehmen oder uns etwas anderes einreden.  
+  - Für das zu kämpfen, was wir wirklich wollen und verdienen, braucht ein ganzes Dorf, damit wir unser Vermächtnis und unsere Rechte als Menschen schützen – verdammt noch mal, wir arbeiten so verdammt hart. Lasst sie uns nicht wegnehmen oder etwas anderes denken.  
 
 
 <br>
@@ -50,44 +50,44 @@
 </tr>
 
 
-###### Ich bin seit 2017 Entwickler auf GNU/Linux _
+###### Ich bin Entwickler auf GNU/Linux seit 2017 _
 
 <br>
 
-> Ich entwickle gern Software und Hardware mit Sicherheitsmechanismen, helfe Menschen bei ihren Technikproblemen und baue neue Wege für besseres Computing.
+> Ich entwickle gern und erstelle Software und Hardware mit Sicherheitsmechanismen, helfe außerdem Menschen bei ihren Technikproblemen und baue neue Wege für besseres Computing.
 
 <br>
 
 ###### Ich arbeite seit 2011 an Projekten _ 
 
-- 2011 ein ferngesteuertes Auto mit Funk gebaut. Ein Licht gebaut, das dem Radio folgt usw.
-- 2015 ein Smart Room gebaut.
-- 2017 Entwicklung mit Linux und Bau von Mini-, Server- und LAN-Lösungen – während ich mit verschiedenen Linux-OS-Distributionen gearbeitet habe.
-- 2021 + komplexe Server und Projekte gebaut. Außerdem Heimprojekte entworfen.
+- 2011 Ein ferngesteuertes Auto gebaut. Ein Licht gebaut, das dem Funk folgt usw.
+- 2015 Ein Smart Room gebaut.
+- 2017 Entwicklung mit Linux und Bau von Mini-, Server- und LAN-Lösungen – während ich mit verschiedenen Linux-Distributionen gearbeitet habe.
+- 2021 + komplexe Server und Projekte gebaut, außerdem Home-Designs.
 
 <br>
 
-> Ich baue gern Schaltkreise und war damit erfolgreich – mit Rohmaterialien Smart Homes von Grund auf zu bauen, Alarmanlagen zu bauen und viele Arten von Sensoren zu bauen. Ich baue gern Mikrochips: angefangen bei einer Platine, auf die ich schrittweise immer komplexere Rechenlogik aufbringe, Ebene um Ebene, bis die Schaltung irgendwann so klein ist, dass sie in einen Wafer gebaut werden kann – ein Mikrochip so winzig, dass das Auge ihn nicht sehen kann. Ich strebe immer danach, die Dinge kleiner zu machen, bis der Mikrochip mindestens 4 bis 8 Bit hat, wenn nicht 128 Bit, für mehr Rechenleistung – alles mit dem Ziel, ihn programmierbar zu machen.
+> Ich baue gern Schaltkreise und war damit erfolgreich – mit Rohmaterialien Smart Homes von Grund auf bauen, Alarmanlagen bauen und viele Arten von Sensoren bauen. Ich liebe es, Mikrochips zu bauen: angefangen bei einer Platine, Ebene für Ebene mit immer komplexerer Rechenlogik erweitert, bis die Schaltung irgendwann so klein ist, dass sie in einen Wafer gebaut werden kann – ein Mikrochip so winzig, dass das Auge ihn nicht sieht. Ich versuche immer, die Dinge kleiner zu machen, bis der Mikrochip mindestens 4 bis 8 Bit hat, wenn nicht sogar 128 Bit, für mehr Rechenleistung – und das alles mit dem Zweck, ihn programmierbar zu machen.
 
-> Nehmen wir zum Beispiel den Bau eines Mikrocontrollers. Wir können uns immer unseren eigenen Prozessor bauen. Eine eigene Architektur zu bauen ist einfacher, als die Leute tun – wenn man eine Idee hat, braucht man nur ein bisschen Wissen darüber, wie Schaltkreise funktionieren, warum man baut, was man baut, und wie man es baut. Man zerlegt das Design in seine eigenen logischen Teilsysteme, sodass daraus ein Prozessor mit vielen logischen Rechenmodulen werden kann. Indem man eine Reihe verschiedener Schaltkreise und logischer Schaltungen verbindet, die man im Laufe der Zeit gebaut hat, ist es immer möglich, einen Mikrochip zu bauen.
+> Nehmen wir als Beispiel den Bau eines Mikrocontrollers. Wir können immer unseren eigenen Prozessor bauen. Eine eigene Architektur zu bauen ist einfacher, als es die Leute darstellen – wenn man eine Idee hat, braucht man nur ein bisschen Wissen darüber, wie Schaltkreise funktionieren, warum man baut, was man baut, und wie man es baut. Man zerlegt das Design in seine logischen Subsysteme, sodass daraus ein Prozessor mit vielen logischen Rechenmodulen werden kann. Indem man eine Menge verschiedener Schaltkreise und logischer Schaltungen verbindet, die man im Laufe der Zeit gebaut hat, ist es immer möglich, einen Mikrochip zu bauen.
 
 <br>
 
 <br>
 
 ### Unsere Kontrolle zurückholen & genießen, was wir als Verbraucher gern tun.
-#### Außerdem: Was wäre das Leben, wenn wir nichts täten, was uns Freude macht?
+#### Was wäre das Leben auch, wenn wir nicht das tun, woran wir Freude haben.
 
-**CyberCrime-Stoppers/CyberCrime-Stoppers** ist ein ✨ _besonderer_ ✨ Ort für Linux und das Zukunftsprojekt für GNU- und Linux-Apps, -Tools, -Treiber & -Dienstprogramme sowie für die Arbeit an Dingen, die für die Open-Source-Community und weltweit wichtig sind, die saubere und nutzbare Linux-Tools braucht, auf die wir uns höchstwahrscheinlich in naher Zukunft verlassen werden – in Zeiten der Not.
+**CyberCrime-Stoppers/CyberCrime-Stoppers** ist ein ✨ _besonderer_ ✨ Ort für Linux und das Zukunftsprojekt für GNU- und Linux-Apps, -Tools, -Treiber & -Dienstprogramme, und für die Arbeit an Dingen, die für die Open-Source-Communitys und weltweit wichtig sind – an sauberen und nutzbaren Tools für Linux, auf die wir uns höchstwahrscheinlich in naher Zukunft verlassen werden. In Zeiten der Not.
 
 - 🔭 Ich arbeite gerade an ... ( icond und LCP ).
 <!--- 🌱 Ich lerne gerade ... Wege, Linux zu verbessern. --->
-- 👯 Ich suche die Zusammenarbeit an ... allem, was mit Linux zu tun hat.
+- 👯 Ich suche nach Möglichkeiten zur Zusammenarbeit an ... allem, was mit Linux zu tun hat.
 - 🤔 Ich suche Hilfe bei ... allem, Ideen & dem, was die Linux-Community braucht.
 <!--- 💬 Frag mich nach ... --->
-- 📫 So erreicht ihr mich: ... per E-Mail: scott.the.developer@email-me.unixinbox.com
+- 📫 So erreicht man mich: ... per E-Mail: scott.the.developer@email-me.unixinbox.com
 <!--- 😄 Pronomen: ... --->
-<!--- ⚡ Fun Fact: ... --->
+<!--- ⚡ Lustige Tatsache: ... --->
 
 ### Folgt mir auf anderen Plattform-Servern
 	   
@@ -100,32 +100,32 @@
  📗 https://www.opendesktop.org/u/cybercrime-stoppers/products
 
 	
- Proton Drive Utility App, offizielle .Deb-Version. – 🔖 https://www.opendesktop.org/p/2372306
+ Proton Drive Utility App, offizielles .Deb-Release. – 🔖 https://www.opendesktop.org/p/2372306
  __________________________________________________________________________________
  
- ## Was gerade bei Big Tech vs. Open-Source-Produkten/Diensten & ihren Communities passiert.
+ ## Was gerade passiert: Big Tech vs. Open-Source-Produkte/Dienste & ihre Communitys.
  __________________________________________________________________________________
 
 <br>
  
 ### Immer an Sicherheit & Privatsphäre denken
-- Ich entwickle und denke mir immer neue Wege aus, um Sicherheitsmechanismen zu verbessern und die Natur der Technik zu stärken, die wir alle als Gesellschaft teilen.
+- Ich entwickle und denke mir immer neue Wege aus, um Sicherheitsmechanismen zu verbessern und die Art der Technologie zu stärken, die wir alle als Gesellschaft teilen.
 - Für die Rechte und Freiheiten kämpfen, die mit der digitalen Welt einhergehen: Lasst uns für das Recht kämpfen, unser Zeug zu besitzen.
 
-### Ziele für die Zukunft von GNU/Linux. [Linux hat Potenzial].
+### Zukunftsziele für GNU/Linux. [Linux hat Potenzial].
 - Weltweit wird uns bewusst, dass Linux überlegene Privatsphäre und Freiheit bietet. Ein Betriebssystem zu haben, auf das wir uns wirklich verlassen können, ist für alle ein Gewinn.
-  Die alte Gesellschaft klammert sich an überholte Denkweisen, die nicht mehr relevant sind. Wahres Glück entsteht, wenn uns keine Kontrolle aufgezwungen wird,
+  Die alte Gesellschaft klammert sich an überholte Denkweisen, die nicht mehr relevant sind. Wahres Glück entsteht daraus, dass uns keine Kontrolle aufgezwungen wird,
   und wir können diese Denkweise für die nächste Generation verändern.
-- Das Großartige an Linux und den Open-Source-Communities, Softwareprodukten & -diensten ist, dass sie jeden anziehen, der basteln, neu bauen, reverse engineeren und mit Software/Hardware tun möchte, was er will – wir möchten mit ihnen tun, was wir wollen.
+- Das Großartige an Linux und den Softwareprodukten und -Diensten der Open-Source-Communitys ist, dass sie alle anziehen, die gern tüfteln, neu bauen, reverse engineeren und mit Software/Hardware machen wollen, was sie möchten – wir tun gern das, was wir wollen.
 
 ### Gefahren durch Megakonzerne & Big Tech
-- Die Fähigkeit, mit der Technologie, für die wir bezahlt haben, zu tun, was wir wollen, sollte nie von Megakonzernen oder bösen Unternehmen kontrolliert werden, die diktieren,
-  was wir mit unseren Maschinen tun. Das ist unzivilisiert und bösartig. Technologie sollte Menschen nicht kontrollieren oder süchtig nach ihren Geräten machen; vielmehr soll sie einem Zweck dienen.
-  Menschen, die Technologie nutzen, sollten die Freiheit haben zu entscheiden, wie und wann sie ihre Geräte nutzen – und wann sie abschalten.
+- Die Möglichkeit, mit der Technologie, für die wir bezahlt haben, zu tun, was wir wollen, sollte niemals von Megakonzernen oder bösen Unternehmen kontrolliert werden, die vorschreiben, was
+  wir mit unseren Maschinen tun. Das ist unzivilisiert und bösartig. Technologie sollte Menschen nicht kontrollieren oder sie von ihren Geräten abhängig machen; vielmehr soll sie einem Zweck dienen.
+  Wer Technologie nutzt, sollte die Freiheit haben zu entscheiden, wie und wann er seine Geräte nutzt – und wann er abschaltet.
 
 ### Ich baue neue Hardware
-- Ich verrate nicht viel über die Hardware, die gerade entwickelt wird, aber sie wird dazu beitragen, die Sicherheit der Technik, die wir heute alle nutzen, zu verändern & neu zu schreiben.
-- Mit diesem Stück Technik werden großartige Dinge kommen.
+- Ich verrate nicht viel über die Hardware, die gerade entwickelt wird, aber sie wird helfen, die Sicherheit der Technologie, die wir heute alle nutzen, zu verändern & neu zu schreiben.
+- Mit diesem Stück Technik kommt etwas Großartiges auf uns zu.
 - 
  __________________________________________________________________________________
 <br>
@@ -135,9 +135,9 @@
   
   <br>
   
-- [✔️] Linux unterstützen & verbessern.<br>
+- [✔️] Linux unterstützen & besser machen.<br>
 - [✔️] Die digitale Freiheit und die Rechte schützen.<br>
-- [✔️] Die Privatsphäre unseres Rechts als Mensch schützen.<br>
+- [✔️] Die Privatsphäre als unser Recht als Mensch schützen.<br>
 - [✔️] Jeder hat das Recht auf freie Meinungsäußerung.<br>
 - [✔️] Weg von Microsoft/Windows hin zu Linux – [als Wahl].<br>
 - [✔️] Neue Verschlüsselungstechnologie für die digitale Welt – Quantenverschlüsselungs-/Kryptografietechnologie.<br>
@@ -148,10 +148,10 @@
 <br>
 <br>
   
-- Das wird den GNU/Linux-Marktanteil erhöhen. Das Ziel war immer Linux, da es 90 % der weltweiten Infrastruktur betreibt, das Internet, smarte Geräte und das IoT (Internet of Things) antreibt. Zweifellos brauchen wir mehr Optionen für Menschen auf der ganzen Welt in Bezug auf Software und Treiber, wenn wir Linux richtig nutzen wollen.
+- Das wird den GNU/Linux-Marktanteil erhöhen. Das Ziel war schon immer Linux, da es 90 % der weltweiten Infrastruktur betreibt, das Internet, smarte Geräte und das IoT (Internet of Things) antreibt. Zweifellos brauchen wir mehr Optionen für Menschen auf der ganzen Welt, was Software und Treiber betrifft, wenn wir Linux richtig nutzen wollen.
 
 
-### ALLE Repositories auf der GitHub-Seite von CyberCrime-Stoppers. 
+### ALLE Repositorys auf der CyberCrime-Stoppers-GitHub-Seite. 
  __________________________________________________________________________________
 
 		
@@ -161,11 +161,11 @@
 		🟧 ORANGE – Erstellt von C.C.S Gesamt ( 1 )
 		🟦 BLAU – Erstellt von C.C.S Gesamt   ( 1 )
 		
-		Offizielle Versionen & nutzbare Apps von C.C.S Gesamt ( 1 ) [PDUA]
-		Erstellte Linux-Apps von C.C.S Gesamtsumme ( 12 )
+		Offizielle Releases & nutzbare Apps von C.C.S Gesamt ( 1 ) [PDUA]
+		Erstellte Linux-Apps von C.C.S Gesamt ( 12 )
 		
 		------------------------------------------------------------
-		Mensch vs. KI bei der Entwicklung meiner Repos
+		Mensch vs. KI bei der Entwicklung meiner Repositorys
 		
 		
 		LLM/KI      ( %% )
@@ -196,9 +196,9 @@
 		
 		🟥 PINK  - Proton AG Konten & Dienste (Apps & Dienstprogramme). 
 		🟩 GRÜN - Icond, L3DPS, LCP, LASUI, (Apps, Tools, Treiber & Dienstprogramme). 
-		🟨 GELB - Firewall & Antivirus (Apps, Dienstprogramme & Dienste) 
+		🟨 GELB - Firewall & Anti-Virus (Apps, Dienstprogramme & Dienste) 
 		🟧 ORANGE - Linux-Benutzerschutz-Authentifizierungssystem - direkt in TPM1.2 + TPM2.0 integriert (Systemd-Ebene)
-		🟦 BLAU - Server, Netzwerke, Internet & DNS, (Apps, Tools & Dienstprogramme)
+		🟦 BLAU - Server, Netzwerk, Internet & DNS, (Apps, Tools & Dienstprogramme)
 		
 		Benutzername des Inhabers _ Akronym
 			C.C.S = CyberCrime-Stoppers - [Der Benutzername und der Inhaber der GitHub-Seite]
@@ -214,11 +214,11 @@
 			> LOW = List of Websites
 			
 		Legende _ Was diese auf den auf dieser GitHub-Seite erstellten Produkten bedeuten.
-			> Apps = [ Needs Attention ]  
-			> Tools = [ Needs Attention ] 
-			> Drivers = [ Needs Attention ]
-			> Services = [ Needs Attention ]
-			> Utilities = [ Needs Attention ]
+			> Apps = [ Bedarf Aufmerksamkeit ]  
+			> Tools = [ Bedarf Aufmerksamkeit ] 
+			> Treiber = [ Bedarf Aufmerksamkeit ]
+			> Dienste = [ Bedarf Aufmerksamkeit ]
+			> Dienstprogramme = [ Bedarf Aufmerksamkeit ]
 			
 __________________________________________________________________________________			
 
