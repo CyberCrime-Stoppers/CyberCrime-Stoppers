@@ -222,7 +222,7 @@ ________________________________________________________________________________
 | 🟦 BLUE | Created by C.C.S | ( 1 ) |
 
 - Official releases & usable apps by C.C.S — Total ( 3 ): [PDUA] [SFE] [ICOND]
-- Created Linux apps by C.C.S — Grand total ( 24 )
+- Created Linux apps by C.C.S — Grand total ( 25 )
 
 **What the colors mean:**
 - 🟥 PINK — Proton AG accounts & services (apps & utilities).
