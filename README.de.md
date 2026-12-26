@@ -1,37 +1,52 @@
-## Hi there 👋
-### Mein Name ist Scott 🙋
+## Hallo zusammen 👋
+### Ich heiße Scott 🙋
 
- > Ideen oder Unterstützung zu diesen Produkten/Diensten per E-Mail an mich @:<br><br>
+Ideen für diese Produkte/Dienste oder Lust, sie zu unterstützen? Schreib mir eine E-Mail an:
 
- - Meine E-Mail
- > <mark>scott.the.developer@email-me.unixinbox.com</mark>
-
- ### Ihr findet mich auch anderswo.
- - Meine GitHub-Seite – https://github.com/CyberCrime-Stoppers
- - Meine Codeberg-Seite – https://codeberg.org/CyberCrime-Stoppers
- - Meine OpenDesktop-Seite – https://www.opendesktop.org/u/CyberCrime-Stoppers
-
- ### Ihr könnt meine Website besuchen, wo alle meine archivierten Projekte/Produkte und sereneOS leben.
- - Meine CodeBase-Seite (meine Domain) – https://www.sereneforge.org/ > öffentlich zugängliche Domain
- - Meine Appstore-Seite (meine Domain) – https://www.sereneapps.org/ > öffentlich zugängliche Domain.
- - Meine Appstore-Forge-Seite (meine Domain) – https://apps.sereneforge.org/ – https://apps.sereneapps.org/ > Diese Domain ist für SereneOS reserviert, um Software-/App-Updates abzuholen. Ebenfalls eine öffentlich zugängliche Domain.
- - Meine Appstore-Apps-Seite (meine Domain) – https://*.getkernel-release.sereneapps.org/ > Diese Domain ist für die Kernel-Patches von SereneOS und Updates zu aktuellen Kernel-Versionen reserviert. Nicht öffentliche Domains
+- **E-Mail:** <mark>scott.the.developer@email-me.unixinbox.com</mark>
 
 <br>
 
-## Die Gier auf Technologie & die reichen Dämonen, die auf so viele Arten Unrecht tun.
-  - Mein Vermächtnis und meine Ziele sind, für das zu kämpfen, was zählt und zivil ist.
-  
-  - CyberCrime-Stoppers bedeutet nicht das, wonach es klingt. Es ist eine Referenz: Öffentlichkeitsarbeit dazu, wie Big Tech in der westlichen Welt – in der heutigen Welt – offenbar für Kriminalität & Gier benutzt wird. Technik ist ein Werkzeug & soll sicher und für alle hilfreich sein!
+### Wo du mich sonst noch findest:
+- Meine GitHub-Seite — https://github.com/CyberCrime-Stoppers
+- Meine Codeberg-Seite — https://codeberg.org/CyberCrime-Stoppers
+- Meine OpenDesktop-Seite — https://www.opendesktop.org/u/CyberCrime-Stoppers
 
-  - Die Macht zu haben, unser Zeug zu besitzen, das wir bezahlt haben und besitzen. Nicht für die Reichen zum Nehmen – wir haben bezahlt, warum sollten wir unsere Privatsphäre als Menschenrecht aufgeben, und warum sollten sie uns nicht erlauben – anders gesagt: es uns nahezu unmöglich machen –, mit unseren Geräten und dem Zeug, das wir besitzen, zu tun, was wir wollen? Wir haben, was wir uns hart erarbeitet haben, und können es reparieren, wie wir wollen; das wird außerdem dazu beitragen, was auf den Mülldeponien landet, zu begrenzen.
+<br>
 
-  - Für das zu kämpfen, was wir wirklich wollen und verdienen, braucht ein ganzes Dorf, damit wir unser Vermächtnis und unsere Rechte als Menschen schützen – verdammt noch mal, wir arbeiten so verdammt hart. Lasst sie uns nicht wegnehmen oder etwas anderes denken.  
+<br>
 
+### Meine Websites sind nur aus einigen Ländern erreichbar, aufgeführt sind sie unten:
+- Kanada
+- Deutschland
+- Schweiz
+- Schweden
+
+<br>
+
+### Besuche meine Websites, auf denen all meine archivierten Projekte/Produkte liegen — und wo sereneOS zu Hause ist.
+- Meine CodeBase-Seite (meine Domain) — https://www.sereneforge.org/ — öffentlich zugängliche Domain
+- Meine App-Store-Seite (meine Domain) — https://www.sereneapps.org/ — öffentlich zugängliche Domain
+- Meine GetSereneOS-Seite (meine Domain) — https://www.getsereneos.com/ — öffentlich zugängliche Domain
+- Meine SereneRepo-Seite (meine Domain) — https://www.serenerepo.com/ — öffentlich zugängliche Domain
+
+### Reservierte / nicht öffentliche Domains — für das Betriebssystem
+- Meine Appstore-Forge-Seite (meine Domains) — https://apps.sereneforge.org/, https://apps.sereneapps.org/, https://getsereneos.com — diese Domain ist für SereneOS reserviert, damit es Software-/App-Updates empfangen kann. Öffentlich zugängliche Domain.
+- Meine Appstore-Apps-Seite (meine Domains) — https://\*.getkernel-release.sereneapps.org/, https://\*.getkernel-do-release.install.getsereneos.com/ — diese Domain ist für Serene's OS-Kernel-Patches und Updates für aktuelle Kernel-Releases reserviert. Nicht öffentliche Domains.
+
+
+## Die Gier in der Technologie & die reichen Dämonen, die auf so viele Arten Unrecht tun
+- Mein Vermächtnis und meine Ziele sind, für das zu kämpfen, was zählt und was anständig ist.
+
+- CyberCrime-Stoppers ist nicht das, was der Name vermuten lässt. Er ist ein Verweis: eine Aufklärung über die Frage, wie Big Tech auf der westlichen Seite der Welt heutzutage offenbar für Kriminalität und Gier benutzt wird. Technik ist ein Werkzeug — sie soll für alle sicher und hilfreich sein!
+
+- Die Macht zu haben, den Scheiß zu besitzen, für den wir bezahlen und der uns gehört — und nicht, dass die Reichen ihn sich einfach nehmen. Wir haben dafür bezahlt, warum sollten wir also unsere Privatsphäre aufgeben, ein Menschenrecht? Warum sollten sie es uns nahezu unmöglich machen, mit unseren Geräten und dem, was uns gehört, das zu tun, was wir wollen? Wir haben, was wir uns hart erarbeitet haben, und wir können es reparieren — ganz nach unserem Wunsch. Das hilft außerdem, den Müll zu begrenzen, der auf der Deponie landet.
+
+- Für das zu kämpfen, was wir wirklich wollen und verdienen, braucht ein ganzes Dorf — um unser Vermächtnis und unsere Rechte als Menschen zu schützen. Mann, wir arbeiten uns so verdammt ab. Lass sie sich das nicht nehmen, und lass sie nicht etwas anderes denken.
 
 <br>
 <br>
-  
+
 ### Ein bisschen über mich.
 
 <br>
@@ -49,181 +64,208 @@
 </td>
 </tr>
 
-
-###### Ich bin Entwickler auf GNU/Linux seit 2017 _
-
-<br>
-
-> Ich entwickle gern und erstelle Software und Hardware mit Sicherheitsmechanismen, helfe außerdem Menschen bei ihren Technikproblemen und baue neue Wege für besseres Computing.
+###### Ich bin seit 2017 Entwickler auf GNU/Linux _
 
 <br>
 
-###### Ich arbeite seit 2011 an Projekten _ 
-
-- 2011 Ein ferngesteuertes Auto gebaut. Ein Licht gebaut, das dem Funk folgt usw.
-- 2015 Ein Smart Room gebaut.
-- 2017 Entwicklung mit Linux und Bau von Mini-, Server- und LAN-Lösungen – während ich mit verschiedenen Linux-Distributionen gearbeitet habe.
-- 2021 + komplexe Server und Projekte gebaut, außerdem Home-Designs.
+> Ich entwickle und entwerfe gern Software und Hardware mit Sicherheitsmechanismen, helfe Menschen bei ihren technischen Problemen und baue neue und bessere Wege des Rechnens.
 
 <br>
 
-> Ich baue gern Schaltkreise und war damit erfolgreich – mit Rohmaterialien Smart Homes von Grund auf bauen, Alarmanlagen bauen und viele Arten von Sensoren bauen. Ich liebe es, Mikrochips zu bauen: angefangen bei einer Platine, Ebene für Ebene mit immer komplexerer Rechenlogik erweitert, bis die Schaltung irgendwann so klein ist, dass sie in einen Wafer gebaut werden kann – ein Mikrochip so winzig, dass das Auge ihn nicht sieht. Ich versuche immer, die Dinge kleiner zu machen, bis der Mikrochip mindestens 4 bis 8 Bit hat, wenn nicht sogar 128 Bit, für mehr Rechenleistung – und das alles mit dem Zweck, ihn programmierbar zu machen.
-
-> Nehmen wir als Beispiel den Bau eines Mikrocontrollers. Wir können immer unseren eigenen Prozessor bauen. Eine eigene Architektur zu bauen ist einfacher, als es die Leute darstellen – wenn man eine Idee hat, braucht man nur ein bisschen Wissen darüber, wie Schaltkreise funktionieren, warum man baut, was man baut, und wie man es baut. Man zerlegt das Design in seine logischen Subsysteme, sodass daraus ein Prozessor mit vielen logischen Rechenmodulen werden kann. Indem man eine Menge verschiedener Schaltkreise und logischer Schaltungen verbindet, die man im Laufe der Zeit gebaut hat, ist es immer möglich, einen Mikrochip zu bauen.
+###### Ich arbeite seit 2011 an Projekten _
+- 2011 — Ein ferngesteuertes Auto mit Funk gebaut, dazu Lichter, die mit dem Funk mitgehen.
+- 2015 — Ein Smart Room gebaut.
+- 2017 — Angefangen, auf Linux zu entwickeln; Mini-PCs, Server und LANs gebaut und dabei mit verschiedenen Linux-Distributionen gearbeitet.
+- 2021+ — Komplexe Server und Projekte gebaut, dazu Hausentwürfe.
 
 <br>
 
+> Ich baue gern Schaltkreise und hatte damit Erfolg — ich baue aus Rohmaterialien Smart Homes von Grund auf, baue Alarmanlagen und viele Arten von Sensoren. Ich liebe es, Mikrochips zu bauen: angefangen bei einer Platine und dann Schicht für Schicht immer komplexere Rechenlogik darauf — Ebene für Ebene, bis die Schaltung irgendwann so klein ist, dass sie auf einen Wafer gebaut werden kann — ein Mikrochip so winzig, dass das Auge ihn nicht sieht. Ich versuche immer, die Dinge kleiner zu machen, bis der Mikrochip mindestens 4 bis 8 Bit hat, wenn nicht sogar 128 Bit, für bessere Rechenleistung — und das alles mit dem Zweck, ihn programmierbar zu machen.
+
+> Nimm zum Beispiel den Bau eines Mikrocontrollers. Wir können uns jederzeit einen eigenen Prozessor bauen. Eine eigene Architektur zu bauen ist einfacher, als die Leute tun — wenn du eine Idee hast, brauchst du nur ein bisschen Wissen darüber, wie Schaltkreise funktionieren, warum du baust, was du baust, und wie du es baust. Du zerlegst das Design in seine eigenen logischen Subsysteme, sodass daraus ein Prozessor mit vielen logischen Rechenmodulen werden kann. Indem du eine Reihe verschiedener Schaltungen und logischer Schaltkreise verbindest, die du im Laufe der Zeit gebaut hast, ist es immer möglich, einen Mikrochip zu bauen.
+
+<br>
 <br>
 
 ### Unsere Kontrolle zurückholen & genießen, was wir als Verbraucher gern tun.
-#### Was wäre das Leben auch, wenn wir nicht das tun, woran wir Freude haben.
+#### Und ehrlich: Was wäre das Leben, wenn wir nicht das täten, was uns Freude macht?
 
-**CyberCrime-Stoppers/CyberCrime-Stoppers** ist ein ✨ _besonderer_ ✨ Ort für Linux und das Zukunftsprojekt für GNU- und Linux-Apps, -Tools, -Treiber & -Dienstprogramme, und für die Arbeit an Dingen, die für die Open-Source-Communitys und weltweit wichtig sind – an sauberen und nutzbaren Tools für Linux, auf die wir uns höchstwahrscheinlich in naher Zukunft verlassen werden. In Zeiten der Not.
+**CyberCrime-Stoppers/CyberCrime-Stoppers** ist ein ✨ _besonderer_ ✨ Ort für Linux — das künftige Ziel für GNU/Linux-Apps, Werkzeuge, Treiber & Utilities und für die Arbeit an Dingen, die für die Open-Source-Communities weltweit zählen, die saubere, nutzbare Werkzeuge für Linux brauchen. Werkzeuge, auf die wir uns in naher Zukunft wohl verlassen werden, in Zeiten, in denen wir sie brauchen.
 
-- 🔭 Ich arbeite gerade an ... ( icond und LCP ).
+- 🔭 Ich arbeite gerade an ... (icond, LCP, S-FS, S-OS, S-DM, S-CP, S-MP).
 <!--- 🌱 Ich lerne gerade ... Wege, Linux zu verbessern. --->
-- 👯 Ich suche nach Möglichkeiten zur Zusammenarbeit an ... allem, was mit Linux zu tun hat.
-- 🤔 Ich suche Hilfe bei ... allem, Ideen & dem, was die Linux-Community braucht.
+- 👯 Ich suche Kooperationen bei ... allem, was mit Linux zu tun hat.
+- 🤔 Ich suche Hilfe bei ... allem — Ideen & dem, was die Linux-Community braucht.
 <!--- 💬 Frag mich nach ... --->
-- 📫 So erreicht man mich: ... per E-Mail: scott.the.developer@email-me.unixinbox.com
+- 📫 So erreichst du mich: ... per E-Mail — scott.the.developer@email-me.unixinbox.com
 <!--- 😄 Pronomen: ... --->
-<!--- ⚡ Lustige Tatsache: ... --->
-
-### Folgt mir auf anderen Plattform-Servern
-	   
-	- 📕 Mein OpenDesktop, HomePage-Benutzername – CyberCrime-Stoppers
-	
-	- 📗 Mein OpenDesktop, Produkte
-	     
- 📕 https://www.opendesktop.org/u/CyberCrime-Stoppers
- 
- 📗 https://www.opendesktop.org/u/cybercrime-stoppers/products
-
-	
- Proton Drive Utility App, offizielles .Deb-Release. – 🔖 https://www.opendesktop.org/p/2372306
- __________________________________________________________________________________
- 
- ## Was gerade passiert: Big Tech vs. Open-Source-Produkte/Dienste & ihre Communitys.
- __________________________________________________________________________________
+<!--- ⚡ Fun Fact: ... --->
 
 <br>
- 
+
+### Folge mir auf anderen Plattform-Servern
+- 📕 Meine OpenDesktop-Homepage (Benutzername: CyberCrime-Stoppers) — https://www.opendesktop.org/u/CyberCrime-Stoppers
+- 📗 Meine OpenDesktop-Produkte — https://www.opendesktop.org/u/cybercrime-stoppers/products
+
+<br>
+
+Proton Drive Utility App — offizielles .Deb-Release — 🔖 https://www.opendesktop.org/p/2372306
+
+__________________________________________________________________________________
+
+## Was gerade passiert: Big Tech vs. Open-Source-Produkte/Dienste & ihre Communities.
+__________________________________________________________________________________
+
+<br>
+
 ### Immer an Sicherheit & Privatsphäre denken
-- Ich entwickle und denke mir immer neue Wege aus, um Sicherheitsmechanismen zu verbessern und die Art der Technologie zu stärken, die wir alle als Gesellschaft teilen.
-- Für die Rechte und Freiheiten kämpfen, die mit der digitalen Welt einhergehen: Lasst uns für das Recht kämpfen, unser Zeug zu besitzen.
+- Ich entwickle immer und denke mir neue Wege aus, um Sicherheitsmechanismen zu verbessern und die Natur der Technologie zu stärken, die wir alle als Gesellschaft teilen.
+- Für die Rechte und Freiheiten kämpfen, die mit der digitalen Welt einhergehen: Lass uns für das Recht kämpfen, unseren Scheiß selbst zu besitzen.
 
-### Zukunftsziele für GNU/Linux. [Linux hat Potenzial].
-- Weltweit wird uns bewusst, dass Linux überlegene Privatsphäre und Freiheit bietet. Ein Betriebssystem zu haben, auf das wir uns wirklich verlassen können, ist für alle ein Gewinn.
-  Die alte Gesellschaft klammert sich an überholte Denkweisen, die nicht mehr relevant sind. Wahres Glück entsteht daraus, dass uns keine Kontrolle aufgezwungen wird,
-  und wir können diese Denkweise für die nächste Generation verändern.
-- Das Großartige an Linux und den Softwareprodukten und -Diensten der Open-Source-Communitys ist, dass sie alle anziehen, die gern tüfteln, neu bauen, reverse engineeren und mit Software/Hardware machen wollen, was sie möchten – wir tun gern das, was wir wollen.
+Mehr über diese Ansichten kannst du hier auf meiner (Website) lesen:
+> Klick hier: https://www.sereneforge.org/blogs/ccs/opinions/always-thinking-security-and-privacy/index.html
 
-### Gefahren durch Megakonzerne & Big Tech
-- Die Möglichkeit, mit der Technologie, für die wir bezahlt haben, zu tun, was wir wollen, sollte niemals von Megakonzernen oder bösen Unternehmen kontrolliert werden, die vorschreiben, was
-  wir mit unseren Maschinen tun. Das ist unzivilisiert und bösartig. Technologie sollte Menschen nicht kontrollieren oder sie von ihren Geräten abhängig machen; vielmehr soll sie einem Zweck dienen.
-  Wer Technologie nutzt, sollte die Freiheit haben zu entscheiden, wie und wann er seine Geräte nutzt – und wann er abschaltet.
+<br>
+
+### Zukunftsziele für GNU/Linux. [Linux hat Potenzial.]
+- Weltweit erkennen wir, dass Linux überlegene Privatsphäre und Freiheit bietet. Ein Betriebssystem zu haben, auf das wir uns wirklich verlassen können, ist ein Vorteil für alle. Die alte Gesellschaft hängt an veralteten Denkweisen, die nicht mehr relevant sind. Wahres Glück kommt daher, dass uns keine Kontrolle aufgezwungen wird — und wir können diese Denkweise für die nächste Generation verändern.
+- Eine der großartigen Seiten von Linux und Open-Source-Community-Software, -Produkten & -Diensten ist, dass sie alle anziehen, die gern basteln, neu bauen, reverse-engineeren und mit der Software und Hardware, die sie besitzen, tun wollen, was sie wollen.
+
+Mehr über diese Ansichten kannst du hier auf meiner (Website) lesen:
+> Klick hier: https://www.sereneforge.org/blogs/ccs/opinions/future-goals-for-gnulinux-linux-has-potential/index.html
+
+<br>
+
+### Was mit den Verrückten in der Welt los ist
+- Wenn jemand einen Dienst anbietet und sein Produkt verkaufen will — nur zu. Aber die großen Softwarefirmen wie Adobe, Microsoft und andere sollten sich mal schön beruhigen und die Leute/Verbraucher entscheiden lassen, wann sie für ein Stück Software bezahlen — besonders wenn Software wie die von Adobe ein so großer Teil der Produktivität so vieler Menschen ist. Wir müssen uns nicht in ihr Monopol zwingen lassen. Es ist eine Schande, dass Adobe und andere Konzerne meinen, den Verbrauchern ihren Willen aufzwingen zu müssen; den Verbrauchern wirklich gut zu dienen, scheint für diese schrecklichen Konzerne Mut zu erfordern. Stattdessen wette ich, dass Verbraucher mehr als bereit wären, für gut gebaute Software zu bezahlen — Software zu bauen kostet ein hübsches Sümmchen, und das wissen die Leute. Aber wenn Konzerne Dinge erzwingen und aus Respektlosigkeit handeln, dann ja — die Verbraucher, die Menschen, werden einen Weg um sie herum finden, wie bei Adobe und ähnlichen geschäftlichen Vorbildern von Produkten. Es ist die Gier, die erschöpfend ist, und die muss aufhören, irgendeine Generation später. Die neue Generation weiß, dass diese Denkweise der Vergangenheit gehörte — einer Zeit des Überlebens — und heute haben wir alles, was wir zum Überleben brauchen, verglichen mit vor über 100 Jahren. Wir müssen langsamer werden und als Gesellschaft, als Ganzes, bessere Dinge finden. Wir teilen etwas Besonderes, und wir unterscheiden uns nicht voneinander, außer wenn wir selbstsüchtig werden — und das liegt daran, dass soziale Medien und Nachrichtenmedien schrecklich waren, die Massen kontrollierten und diktierten, wie wir ihrer Meinung nach zu funktionieren haben, zu ihrem Nutzen. Und dessen werden wir uns immer mehr bewusst. Sich kontrolliert zu fühlen ist alt und überholt, meiner Meinung nach — und schau, wohin es uns bringt. Schau dich um und denk nach: Was tun wir da?
+
+Mehr über diese Ansichten kannst du hier auf meiner (Website) lesen:
+> Klick hier: https://www.sereneforge.org/blogs/ccs/opinions/what-is-going-on-with-the-crazies-in-the-world/index.html
+
+<br>
+
+### Gefahren von Megakonzernen & Big Tech
+- Dass wir mit der Technik, für die wir bezahlt haben, machen können, was wir wollen, sollte niemals von Megakonzernen oder bösen Unternehmen kontrolliert werden, die uns vorschreiben, was wir auf unseren Geräten tun dürfen. Das ist unzivilisiert und bösartig. Technik sollte Menschen nicht kontrollieren oder sie von ihren Geräten abhängig machen; vielmehr soll sie einem Zweck dienen. Wer Technik nutzt, sollte frei entscheiden können, wie und wann er seine Geräte nutzt – und wann er abschaltet.
+
+Mehr zu diesen Ansichten finden Sie hier auf meiner (Website):
+> Hier klicken: https://www.sereneforge.org/blogs/ccs/opinions/dangers-on-mega-corps-and-big-tech/index.html
+
+<br>
 
 ### Ich baue neue Hardware
-- Ich verrate nicht viel über die Hardware, die gerade entwickelt wird, aber sie wird helfen, die Sicherheit der Technologie, die wir heute alle nutzen, zu verändern & neu zu schreiben.
-- Mit diesem Stück Technik kommt etwas Großartiges auf uns zu.
-- 
- __________________________________________________________________________________
+- Über die Hardware, die derzeit entwickelt wird, verrate ich nicht viel, aber sie wird dazu beitragen, die Sicherheit der Technik, die wir heute alle nutzen, zu verändern und neu zu schreiben.
+- Mit diesem Stück Technik kommen große Dinge auf uns zu.
+
+Mehr zu diesen Ansichten finden Sie hier auf meiner (Website):
+> Hier klicken: https://www.sereneforge.org/blogs/hardware/i-am-building-on-new-hardware/index.html
+
+__________________________________________________________________________________
 <br>
-  <strong> Die unten aufgeführten Ziele 👇 </strong><br><br>
-  
-- [✔️]Ein Betriebssystem bauen – Linux-Distribution im Sinn.
-  
-  <br>
-  
-- [✔️] Linux unterstützen & besser machen.<br>
-- [✔️] Die digitale Freiheit und die Rechte schützen.<br>
-- [✔️] Die Privatsphäre als unser Recht als Mensch schützen.<br>
-- [✔️] Jeder hat das Recht auf freie Meinungsäußerung.<br>
-- [✔️] Weg von Microsoft/Windows hin zu Linux – [als Wahl].<br>
-- [✔️] Neue Verschlüsselungstechnologie für die digitale Welt – Quantenverschlüsselungs-/Kryptografietechnologie.<br>
-- [✔️] Neue Hardware und Software entwickeln – um Sicherheit, KI, Quantencomputing, [neue Generation DDoS] usw. zu härten.<br>
-- [✔️] Mehr Unterstützung für Software und Hardware für GNU/Linux entwickeln.<br>
-- [✔️] Mehr Treiberunterstützung für neuere und derzeit nicht unterstützte Hardware entwickeln.
+
+<strong> Die unten aufgeführten Ziele 👇 </strong>
 
 <br>
+
+- [x] Ein Betriebssystem bauen — eine Linux-Distribution ist geplant.
+- [x] Linux unterstützen & verbessern.
+- [x] Die digitale Freiheit und digitale Rechte schützen.
+- [x] Unsere Privatsphäre als Menschenrecht schützen.
+- [x] Jeder hat das Recht auf freie Meinungsäußerung.
+- [x] Weg von Microsoft/Windows hin zu Linux — als Wahlmöglichkeit.
+- [x] Neue Verschlüsselungstechnik für die digitale Welt — Quantenverschlüsselung / kryptografische Technik.
+- [x] Neue Hardware und Software entwickeln — zur Stärkung der Sicherheit, von KI, Quantencomputing, [New Gen DDoS] usw.
+- [x] Mehr Unterstützung für Software und Hardware unter GNU/Linux entwickeln.
+- [x] Mehr Treiberunterstützung für neuere Hardware und für derzeit nicht unterstützte Hardware entwickeln.
+
 <br>
-  
-- Das wird den GNU/Linux-Marktanteil erhöhen. Das Ziel war schon immer Linux, da es 90 % der weltweiten Infrastruktur betreibt, das Internet, smarte Geräte und das IoT (Internet of Things) antreibt. Zweifellos brauchen wir mehr Optionen für Menschen auf der ganzen Welt, was Software und Treiber betrifft, wenn wir Linux richtig nutzen wollen.
+<br>
 
+- Das wird den Marktanteil von GNU/Linux erhöhen. Das Ziel war schon immer Linux, da es 90 % der weltweiten Infrastruktur betreibt und das Internet, Smart Devices und das IoT (Internet of Things) antreibt. Zweifellos brauchen wir mehr Auswahlmöglichkeiten für Menschen auf der ganzen Welt, was Software und Treiber angeht, wenn wir Linux richtig nutzen wollen.
 
-### ALLE Repositorys auf der CyberCrime-Stoppers-GitHub-Seite. 
- __________________________________________________________________________________
+<br>
 
-		
-		🟥 PINK  – Erstellt von C.C.S Gesamt  ( 1 )
-		🟩 GRÜN – Erstellt von C.C.S Gesamt  ( 4 )
-		🟨 GELB – Erstellt von C.C.S Gesamt ( 2 )
-		🟧 ORANGE – Erstellt von C.C.S Gesamt ( 1 )
-		🟦 BLAU – Erstellt von C.C.S Gesamt   ( 1 )
-		
-		Offizielle Releases & nutzbare Apps von C.C.S Gesamt ( 1 ) [PDUA]
-		Erstellte Linux-Apps von C.C.S Gesamt ( 12 )
-		
-		------------------------------------------------------------
-		Mensch vs. KI bei der Entwicklung meiner Repositorys
-		
-		
-		LLM/KI      ( %% )
+### Alle Repositories auf der GitHub-Seite von CyberCrime-Stoppers.
+__________________________________________________________________________________
 
-		[pdua]      (25 %)
-		[lcp]       (60 %)
-		[l3dps]     (    )
-		[lasui]     (    )
-		[alf]       (    )
-		[linupa]    (    )
-		[ubdns]     (    )
-		[low]       (    )
-		
-		
-		HUMAN       ( %% )
-		
-		[pdua]      (75 %)
-		[lcp]       (40 %)
-		[l3dps]     (    )
-		[lasui]     (    )
-		[alf]       (    )
-		[linupa]    (    )
-		[ubdns]     (    )
-		[low]       (    )
-		
-		
-		------------------------------------------------------------
-		
-		🟥 PINK  - Proton AG Konten & Dienste (Apps & Dienstprogramme). 
-		🟩 GRÜN - Icond, L3DPS, LCP, LASUI, (Apps, Tools, Treiber & Dienstprogramme). 
-		🟨 GELB - Firewall & Anti-Virus (Apps, Dienstprogramme & Dienste) 
-		🟧 ORANGE - Linux-Benutzerschutz-Authentifizierungssystem - direkt in TPM1.2 + TPM2.0 integriert (Systemd-Ebene)
-		🟦 BLAU - Server, Netzwerk, Internet & DNS, (Apps, Tools & Dienstprogramme)
-		
-		Benutzername des Inhabers _ Akronym
-			C.C.S = CyberCrime-Stoppers - [Der Benutzername und der Inhaber der GitHub-Seite]
-		
-		Apps _ Akronym
-			> PDUA = Proton Drive Utility App
-			> LCP = Linux Control Panel
-			> L3DPS = Linux 3D Printing System
-			> LASUI = Linux Advanced Security User Interface
-			> ALF = Linux Advanced Firewall
-			> LINUPA = Linux User Pin Athenticator	
-			> UBDNS = uBlockDNS Configuration GUI
-			> LOW = List of Websites
-			
-		Legende _ Was diese auf den auf dieser GitHub-Seite erstellten Produkten bedeuten.
-			> Apps = [ Bedarf Aufmerksamkeit ]  
-			> Tools = [ Bedarf Aufmerksamkeit ] 
-			> Treiber = [ Bedarf Aufmerksamkeit ]
-			> Dienste = [ Bedarf Aufmerksamkeit ]
-			> Dienstprogramme = [ Bedarf Aufmerksamkeit ]
-			
-__________________________________________________________________________________			
+**Mensch vs. KI — bei der Entwicklung von Repos:**
 
- ### Meine persönlichen & erstellten Repos. (Original).
-	
+| Repo | LLM/KI (%) | Mensch (%) |
+|--------|-----------|-----------|
+| pdua | 27 % | 73 % |
+| lcp | 80 % | 20 % |
+| l3dps | 99 % | 01 % |
+| lasui | | |
+| alf | | |
+| linupa | | |
+| ubdns | | |
+| low | | |
+
+**SereneOS-Prioritätssoftware:**
+
+| Repo | LLM/KI (%) | Mensch (%) |
+|-------|-----------|-----------|
+| S-DM | 95 % | 05 % |
+| S-CP | 94 % | 06 % |
+| S-MP | 91 % | 09 % |
+| S-OS | 97 % | 03 % |
+| S-AS | 97 % | 03 % |
+| S-FE | 98 % | 02 % |
+
+**Repository-Farben — erstellt von C.C.S:**
+
+| Farbe | Kategorie | Gesamt |
+|-------|----------|-------|
+| 🟥 PINK | Erstellt von C.C.S | ( 1 ) |
+| 🟩 GRÜN | Erstellt von C.C.S | ( 4 ) |
+| 🟨 GELB | Erstellt von C.C.S | ( 2 ) |
+| 🟧 ORANGE | Erstellt von C.C.S | ( 1 ) |
+| 🟦 BLAU | Erstellt von C.C.S | ( 1 ) |
+
+- Offizielle Releases & nutzbare Apps von C.C.S — Gesamt ( 3 ): [PDUA] [SFE] [ICOND]
+- Erstellte Linux-Apps von C.C.S — Gesamtsumme ( 24 )
+
+**Was die Farben bedeuten:**
+- 🟥 PINK — Proton-AG-Konten & -Dienste (Apps & Utilities).
+- 🟩 GRÜN — Icond, L3DPS, LCP, LASUI (Apps, Tools, Treiber & Utilities).
+- 🟨 GELB — Firewall & Antivirus (Apps, Utilities & Dienste).
+- 🟧 ORANGE — Linux User Pin Authentication System — direkt in TPM1.2 + TPM2.0 integriert (auf systemd-Ebene).
+- 🟦 BLAU — Server, Netzwerke, Internet & DNS (Apps, Tools & Utilities).
+
+**Besitzer-Benutzername _ Akronym:**
+- C.C.S = CyberCrime-Stoppers — [der Benutzername & Besitzer der GitHub-Seite]
+
+**Apps _ Akronyme:**
+- PDUA = Proton Drive Utility App
+- LCP = Linux Control Panel
+- L3DPS = Linux 3D Printing System
+- LASUI = Linux Advanced Security User Interface
+- ALF = Linux Advanced Firewall
+- LINUPA = Linux User Pin Authenticator
+- UBDNS = uBlockDNS Configuration GUI
+- LOW = List of Websites
+- LEDPUP = Linux Error Dialog Pop-Up
+- ICOND = Icon Directory (zum Speichern Ihres Desktop-Layouts in Snapshots, um es wiederherzustellen, falls Ihr Desktop beschädigt wurde)
+
+**Akronyme — SereneOS-Prioritätssoftware:**
+- S-DM = SereneDisk Manager
+- S-CP = Serene Control Panel
+- S-MP = Serene Media Player
+- S-OS = Serene Operating System
+- S-AS = Serene App Store
+- S-FE = Serene File Explorer
+- S-LSU = Serene Local Sync Utility
+
+**Legende _ was diese bei den auf dieser GitHub-Seite erstellten Produkten bedeuten:**
+- Apps = [ Needs Attention ]
+- Tools = [ Needs Attention ]
+- Drivers = [ Needs Attention ]
+- Services = [ Needs Attention ]
+- Utilities = [ Needs Attention ]
+
+__________________________________________________________________________________
+
+### Meine persönlichen & selbst erstellten Repos (Original).
+
 <tr>
  <td>
 <!--- 1   --->
